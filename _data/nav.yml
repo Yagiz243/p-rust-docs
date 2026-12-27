@@ -1,0 +1,24 @@
+- en: Begin
+  fr: Débuter
+  pages:
+    - { slug: start, en: Install and first app, fr: Installer et première application }
+    - { slug: todo, en: "Tutorial: a to-do list", fr: "Tutoriel : une liste de tâches" }
+    - { slug: rust, en: New to Rust?, fr: Tu ne connais pas Rust ? }
+- en: Build screens
+  fr: Construire les écrans
+  pages:
+    - { slug: look, en: Colours and tabs, fr: Couleurs et onglets }
+    - { slug: social, en: A social feed, fr: Un réseau social }
+- en: Go further
+  fr: Aller plus loin
+  pages:
+    - { slug: data, en: Keep data, fr: Garder des données }
+    - { slug: server, en: Talk to a server, fr: Parler à un serveur }
+    - { slug: backend, en: Write the backend, fr: Faire le backend }
+    - { slug: phone, en: Use the phone, fr: Utiliser le téléphone }
+- en: Share your app
+  fr: Partager ton application
+  pages:
+    - { slug: android, en: Android and Google Play, fr: Android et Play Store }
+    - { slug: iphone, en: iPhone, fr: iPhone }
+    - { slug: computers, en: "Windows, Mac and Linux", fr: "Windows, Mac et Linux" }

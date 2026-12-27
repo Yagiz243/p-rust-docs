@@ -1,0 +1,9 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- for group in site.data.nav %}
+<p class="group">{{ group[lang] }}</p>
+<ul>
+{%- for p in group.pages %}
+<li><a href="{{ '/' | relative_url }}{{ lang }}/{{ p.slug }}.html"{% if p.slug == page.slug %} aria-current="page"{% endif %}>{{ p[lang] }}</a></li>
+{%- endfor %}
+</ul>
+{%- endfor %}

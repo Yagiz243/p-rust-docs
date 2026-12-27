@@ -1,0 +1,23 @@
+---
+layout: base
+---
+{%- assign lang = page.lang -%}{%- assign t = site.data.ui[lang] -%}
+<div class="shell">
+<details class="menu"><summary>{{ t.menu }}</summary><nav aria-label="{{ t.menu }}">{% include nav.html %}</nav></details>
+<nav class="side" aria-label="{{ t.menu }}">{% include nav.html %}</nav>
+<main id="content">
+<h1>{{ page.title }}</h1>
+{{ content }}
+{%- assign before = nil -%}{%- assign after = nil -%}{%- assign found = false -%}{%- assign last = nil -%}
+{%- for group in site.data.nav -%}{%- for p in group.pages -%}
+{%- if found and after == nil -%}{%- assign after = p -%}{%- endif -%}
+{%- if p.slug == page.slug -%}{%- assign found = true -%}{%- assign before = last -%}{%- endif -%}
+{%- assign last = p -%}
+{%- endfor -%}{%- endfor %}
+<nav class="turn" aria-label="{{ t.previous }}, {{ t.next }}">
+{% if before %}<a rel="prev" href="{{ before.slug }}.html"><span>{{ t.previous }}</span>{{ before[lang] }}</a>{% endif %}
+{% if after %}<a rel="next" href="{{ after.slug }}.html"><span>{{ t.next }}</span>{{ after[lang] }}</a>{% endif %}
+</nav>
+<p class="edit"><a href="https://github.com/Yagiz243/p-rust-docs/edit/main/{{ page.path }}">{{ t.edit }}</a></p>
+</main>
+</div>

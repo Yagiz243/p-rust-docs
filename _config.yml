@@ -1,0 +1,17 @@
+title: P-Rust
+url: https://yagiz243.github.io
+baseurl: /p-rust-docs
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: code
+exclude: [code, tools, README.md, LICENSE]
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }
+  - scope: { path: en }
+    values: { lang: en }
+  - scope: { path: fr }
+    values: { lang: fr }

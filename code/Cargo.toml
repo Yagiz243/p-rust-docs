@@ -1,0 +1,9 @@
+[workspace]
+members = ["counter", "todo-1", "todo-2", "todo-3", "todo-4", "todo-5", "todo-6", "todo-7"]
+resolver = "2"
+
+[profile.release]
+opt-level = "z"
+lto = true
+panic = "abort"
+strip = true

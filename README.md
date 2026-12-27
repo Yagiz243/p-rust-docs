@@ -2,12 +2,19 @@
 
 Learn [P-Rust](https://github.com/Yagiz243/p-rust), a framework to write one app in Rust and run it on Android, iPhone, the web, Windows, macOS and Linux.
 
-- **English**: [Read the guide](en/guide.md)
-- **Français** : [Lire le guide](fr/guide.md)
+- **English**: [Read the documentation](https://yagiz243.github.io/p-rust-docs/)
+- **Français** : [Lire la documentation](https://yagiz243.github.io/p-rust-docs/fr/)
 
 Want to see finished apps first? Open [p-rust-examples](https://github.com/Yagiz243/p-rust-examples).
 
-Step-by-step tutorials, from a to-do list to a full online shop, are being written.
+Start with the [to-do list tutorial](https://yagiz243.github.io/p-rust-docs/en/todo.html). A tutorial for a full online shop is being written.
+
+## In this repository
+
+- `en` and `fr`: the pages, in Markdown
+- `code`: the apps built in the tutorials, tested on each change
+- `demo`: the same apps, ready to run in the pages
+- `tools/check.py`: checks that the code in the pages is the tested code
 
 ## Contributing
 
