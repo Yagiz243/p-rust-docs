@@ -29,13 +29,15 @@ p-rust run mac        # dans une fenêtre, sur un Mac
 p-rust run ios        # dans le simulateur d'iPhone, sur un Mac
 ```
 
-Pour partir d'une application déjà faite, ajoute `--modele` : `compteur`, `taches`, `boutique`, `formulaire` ou `telephone`.
+Pour partir d'une application déjà faite, ajoute `--template` : `counter` (compteur), `todo` (tâches), `shop` (boutique), `booking` (formulaire) ou `phone` (téléphone).
 
 ```
-p-rust new ma-boutique --modele boutique
+p-rust new ma-boutique --template shop
 ```
 
 Le nom affiché, l'identifiant et la couleur de l'icône se règlent dans `Cargo.toml`, sous `[package.metadata.p-rust]`.
+P-Rust écrit lui-même quelques mots, comme « Retour » et « Afficher », en français ou en anglais selon l'appareil. Ajoute
+`language = "fr"` pour les avoir toujours en français. L'outil et les modèles, eux, sont en anglais.
 
 ## Comprendre le code
 
@@ -77,5 +79,5 @@ export_app!(Counter);
 <figure class="demo" data-app="counter"><img src="../img/counter.webp" alt="L'application compteur" width="390" height="660"><figcaption>C'est l'application ci-dessus, en Rust.</figcaption></figure>
 
 Après chaque message, P-Rust appelle `view` et met l'écran à jour. Pour changer de page, garde la page active dans
-l'état et choisis l'écran avec `match`. La liste des composants est dans
-[AGENTS.md](https://github.com/Yagiz243/p-rust/blob/main/cli/modeles/depart/AGENTS.md#composants).
+l'état et choisis l'écran avec `match`. Chaque composant a son image et son code dans
+[Composants](components.html).

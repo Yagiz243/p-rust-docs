@@ -13,6 +13,6 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
 [package.metadata.p-rust]
-nom = "Counter"
+name = "Counter"
 id = "docs.prust.counter"
-couleur = "#2447D6"
+color = "#2447D6"

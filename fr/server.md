@@ -41,7 +41,7 @@ La connexion s'arrête quand l'application est fermée, et le téléphone peut l
 reconnecte-toi et recharge ce qui a changé. L'exemple [`chat`](https://github.com/Yagiz243/p-rust-examples/tree/main/chat) montre tout cela, avec son serveur. Pour l'essayer, dans le dossier `p-rust-examples` :
 
 ```
-cargo run -p discussion-serveur
+cargo run -p chat-server
 ```
 
 puis, dans un autre terminal, `cd chat/app` et `p-rust run web`. Ouvre la page dans deux navigateurs

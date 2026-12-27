@@ -13,6 +13,6 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
 [package.metadata.p-rust]
-nom = "To do"
+name = "To do"
 id = "docs.prust.todo_7"
-couleur = "#176B43"
+color = "#176B43"

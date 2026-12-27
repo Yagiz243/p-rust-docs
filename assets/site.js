@@ -22,7 +22,7 @@ for (const table of document.querySelectorAll("table")) {
   box.append(table);
 }
 // A picture first, to save data. The real app loads when asked.
-for (const demo of document.querySelectorAll(".demo")) {
+for (const demo of document.querySelectorAll(".demo[data-app]")) {
   const img = demo.querySelector("img");
   const b = document.createElement("button");
   b.textContent = d.try;
@@ -30,6 +30,11 @@ for (const demo of document.querySelectorAll(".demo")) {
     const app = document.createElement("iframe");
     app.src = d.demo + demo.dataset.app + ".html";
     app.title = img.alt;
+    if (demo.dataset.page) {
+      // The component gallery opens on the page it finds here.
+      try { localStorage.setItem("p-rust:docs.prust.components", demo.dataset.page); } catch {}
+      app.style.height = Math.max(img.clientHeight, 340) + "px";
+    }
     img.replaceWith(app);
     b.remove();
     app.focus();

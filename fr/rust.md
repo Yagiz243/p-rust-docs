@@ -5,7 +5,7 @@ slug: rust
 
 Une application P-Rust s'écrit en Rust : il n'y a pas encore de façon de s'en passer. Mais il en faut peu pour commencer.
 
-**1. Pars d'un modèle.** Crée une application avec `--modele boutique`, puis change les textes, les prix et les couleurs
+**1. Pars d'un modèle.** Crée une application avec `--template shop`, puis change les textes, les prix et les couleurs
 dans `src/lib.rs`. Relance `p-rust run web` après chaque changement.
 
 **2. Fais-toi aider par une IA.** Chaque nouveau projet contient `AGENTS.md`, un résumé de P-Rust fait pour les assistants.

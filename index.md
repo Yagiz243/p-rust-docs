@@ -37,7 +37,7 @@ cd my-app
 p-rust run web
 ```
 
-Then build something real: the [to-do list tutorial](en/todo.html) goes from an empty file to an app on your phone.
+Then build something real: a [to-do list](en/todo.html) for a start, then a complete [online shop](en/shop.html). To find a building block, open the [components](en/components.html).
 
 ## One app, six platforms
 
@@ -52,7 +52,7 @@ The code stays the same. Only the command changes:
 | Mac | `p-rust run mac` |
 | Linux | `p-rust run linux` |
 
-P-Rust is young. The API can still change, and apps have been tried on few real phones. The command line tool still prints its messages in French.
+P-Rust is young. The API can still change, and apps have been tried on few real phones.
 
 ## All the pages
 

@@ -9,7 +9,7 @@ seulement recevoir et rendre du JSON.
 [`notes`](https://github.com/Yagiz243/p-rust-examples/tree/main/notes) est un exemple complet, avec comptes et notes. Lance le serveur dans un terminal :
 
 ```
-cargo run -p carnet-serveur
+cargo run -p notes-server
 ```
 
 et l'application dans un autre :
@@ -23,11 +23,11 @@ Voici ce que ce serveur sait faire. Le même contrat peut être écrit dans n'im
 
 | Requête | Envoie | Reçoit |
 |---|---|---|
-| `POST /inscription` | `{"nom", "mot_de_passe"}` | `{"nom", "jeton"}` |
-| `POST /connexion` | `{"nom", "mot_de_passe"}` | `{"nom", "jeton"}` |
-| `POST /deconnexion` | le jeton | rien |
-| `GET /notes` | le jeton | `[{"id", "texte"}]` |
-| `POST /notes` | le jeton, `{"texte"}` | `{"id", "texte"}` |
+| `POST /sign-up` | `{"name", "password"}` | `{"name", "token"}` |
+| `POST /sign-in` | `{"name", "password"}` | `{"name", "token"}` |
+| `POST /sign-out` | le jeton | rien |
+| `GET /notes` | le jeton | `[{"id", "text"}]` |
+| `POST /notes` | le jeton, `{"text"}` | `{"id", "text"}` |
 | `DELETE /notes/{id}` | le jeton | rien |
 
 Avec Rust des deux côtés, l'application et le serveur partagent leurs types (`notes/types`) : si tu changes

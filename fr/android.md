@@ -33,13 +33,13 @@ remplace celui de P-Rust. L'exemple [`shop`](https://github.com/Yagiz243/p-rust-
 3. Donne la clé à P-Rust, puis fabrique le fichier :
 
    ```
-   export P_RUST_CLE=ma-cle.jks
-   export P_RUST_CLE_ALIAS=ma-cle
-   export P_RUST_CLE_MOT_DE_PASSE='ton mot de passe'
+   export P_RUST_KEY=ma-cle.jks
+   export P_RUST_KEY_ALIAS=ma-cle
+   export P_RUST_KEY_PASSWORD='ton mot de passe'
    p-rust build play
    ```
 
-   Sous Windows, dans PowerShell, écris `$env:P_RUST_CLE = "ma-cle.jks"`, et de même pour les autres.
+   Sous Windows, dans PowerShell, écris `$env:P_RUST_KEY = "ma-cle.jks"`, et de même pour les autres.
 4. Crée un compte développeur sur [Google Play Console](https://play.google.com/console), qui est payant, et envoie le
    fichier `.aab` de `target/p-rust/`.
 

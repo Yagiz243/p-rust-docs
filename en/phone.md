@@ -33,12 +33,12 @@ Msg::Remind => ctx.notify(
 | Share, copy, open a website | `ctx.share(text)`, `ctx.copy(text)`, `ctx.open(url)` |
 | Vibrate | `ctx.vibrate()` |
 
-Notifications, location (`position`) and the microphone (`micro`) need the user's permission. Declare them in
+Notifications, location and the microphone need the user's permission. Declare them in
 `Cargo.toml`:
 
 ```toml
 [package.metadata.p-rust]
-permissions = ["notifications", "position", "micro"]
+permissions = ["notifications", "location", "microphone"]
 ```
 
 The user can refuse: always handle the `Err` case. Photos need no permission.
@@ -51,4 +51,4 @@ Good to know:
   available yet in the Android, iPhone and desktop apps.
 - Some features are limited in the browser. On iPhone, web notifications require adding the page to the Home Screen.
 
-`p-rust new demo --modele telephone` creates an app that shows all these features.
+`p-rust new demo --template phone` creates an app that shows all these features.

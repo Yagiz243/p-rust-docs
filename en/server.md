@@ -42,7 +42,7 @@ reconnect and reload what has changed. The
 from the `p-rust-examples` folder:
 
 ```
-cargo run -p discussion-serveur
+cargo run -p chat-server
 ```
 
 then, in another terminal, `cd chat/app` and `p-rust run web`. Open the page in two different browsers to talk between

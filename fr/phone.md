@@ -37,7 +37,7 @@ Les notifications, la position et le micro demandent l'accord de l'utilisateur. 
 
 ```toml
 [package.metadata.p-rust]
-permissions = ["notifications", "position", "micro"]
+permissions = ["notifications", "location", "microphone"]
 ```
 
 L'utilisateur peut refuser : traite toujours le cas `Err`. Les photos n'ont pas besoin d'autorisation.
@@ -49,4 +49,4 @@ L'utilisateur peut refuser : traite toujours le cas `Err`. Les photos n'ont pas 
 - Les notifications envoyées par un serveur marchent sur le web, avec `ctx.subscribe_push` : regarde l'exemple `chat`. Dans les applications Android, iPhone et ordinateur, elles ne sont pas encore disponibles.
 - Dans le navigateur, certaines fonctions sont limitées. Sur iPhone, les notifications demandent d'ajouter la page à l'écran d'accueil.
 
-`p-rust new essai --modele telephone` crée une application qui montre toutes ces fonctions.
+`p-rust new essai --template phone` crée une application qui montre toutes ces fonctions.

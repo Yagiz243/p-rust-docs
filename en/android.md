@@ -33,13 +33,13 @@ files of P-Rust. The [`shop`](https://github.com/Yagiz243/p-rust-examples/tree/m
 3. Give the key to P-Rust, then build the file:
 
    ```
-   export P_RUST_CLE=my-key.jks
-   export P_RUST_CLE_ALIAS=my-key
-   export P_RUST_CLE_MOT_DE_PASSE='your password'
+   export P_RUST_KEY=my-key.jks
+   export P_RUST_KEY_ALIAS=my-key
+   export P_RUST_KEY_PASSWORD='your password'
    p-rust build play
    ```
 
-   On Windows, in PowerShell, write `$env:P_RUST_CLE = "my-key.jks"`, and the same for the others.
+   On Windows, in PowerShell, write `$env:P_RUST_KEY = "my-key.jks"`, and the same for the others.
 4. Create a developer account on the [Google Play Console](https://play.google.com/console), which is not free, and upload
    the `.aab` file from `target/p-rust/`.
 

@@ -3,8 +3,6 @@ title: "Install and first app"
 slug: start
 ---
 
-> The command line tool still prints its messages in French, and some option names are French words. An English version is being written. This guide explains each of them.
-
 ## Install
 
 1. Install Rust from [rustup.rs](https://rustup.rs).
@@ -31,22 +29,23 @@ p-rust run mac        # in a window, on a Mac
 p-rust run linux      # in a window, on Linux
 ```
 
-To start from a finished app, add `--modele` (template) with one of these names:
+To start from a finished app, add `--template` with one of these names:
 
 | Name | App |
 |---|---|
-| `compteur` | a counter |
-| `taches` | a to-do list |
-| `formulaire` | a booking form |
-| `telephone` | photos, notifications and location |
-| `boutique` | a shop |
+| `counter` | a counter |
+| `todo` | a to-do list |
+| `booking` | a booking form |
+| `phone` | photos, notifications and location |
+| `shop` | a shop |
 
 ```
-p-rust new my-shop --modele boutique
+p-rust new my-shop --template shop
 ```
 
-The displayed name (`nom`), the app identifier (`id`) and the icon colour (`couleur`) are set in `Cargo.toml`, under
-`[package.metadata.p-rust]`.
+The displayed name (`name`), the app identifier (`id`) and the icon colour (`color`) are set in `Cargo.toml`, under
+`[package.metadata.p-rust]`. P-Rust writes a few words itself, such as "Back" and "Show", in English or French, following
+the device. Add `language = "en"` to always have them in English.
 
 ## Understand the code
 
@@ -88,5 +87,5 @@ export_app!(Counter);
 <figure class="demo" data-app="counter"><img src="../img/counter.webp" alt="The counter app" width="390" height="660"><figcaption>This is the app above, running in Rust.</figcaption></figure>
 
 After each message, P-Rust calls `view` and updates the screen. To move between pages, keep the current page in the
-state and pick the screen with `match`. Every component is listed in
-[AGENTS.md](https://github.com/Yagiz243/p-rust/blob/main/cli/modeles/depart/AGENTS.md#composants) (in French for now).
+state and pick the screen with `match`. Every component has its picture and its code in
+[Components](components.html).

@@ -3,7 +3,7 @@
 <p class="group">{{ group[lang] }}</p>
 <ul>
 {%- for p in group.pages %}
-<li><a href="{{ '/' | relative_url }}{{ lang }}/{{ p.slug }}.html"{% if p.slug == page.slug %} aria-current="page"{% endif %}>{{ p[lang] }}</a></li>
+<li><a href="{{ '/' | relative_url }}{{ lang }}/{{ p.slug }}.html"{% assign top = page.slug | split: "/" | first %}{% if p.slug == top %} aria-current="{% if p.slug == page.slug %}page{% else %}true{% endif %}"{% endif %}>{{ p[lang] }}</a></li>
 {%- endfor %}
 </ul>
 {%- endfor %}

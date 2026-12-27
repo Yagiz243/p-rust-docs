@@ -6,6 +6,7 @@ layout: base
 <details class="menu"><summary>{{ t.menu }}</summary><nav aria-label="{{ t.menu }}">{% include nav.html %}</nav></details>
 <nav class="side" aria-label="{{ t.menu }}">{% include nav.html %}</nav>
 <main id="content">
+{% if page.slug contains "components/" %}<p class="up"><a href="{{ '/' | relative_url }}{{ lang }}/components.html">{{ t.components }}</a></p>{% endif %}
 <h1>{{ page.title }}</h1>
 {{ content }}
 {%- assign before = nil -%}{%- assign after = nil -%}{%- assign found = false -%}{%- assign last = nil -%}
@@ -14,10 +15,10 @@ layout: base
 {%- if p.slug == page.slug -%}{%- assign found = true -%}{%- assign before = last -%}{%- endif -%}
 {%- assign last = p -%}
 {%- endfor -%}{%- endfor %}
-<nav class="turn" aria-label="{{ t.previous }}, {{ t.next }}">
-{% if before %}<a rel="prev" href="{{ before.slug }}.html"><span>{{ t.previous }}</span>{{ before[lang] }}</a>{% endif %}
-{% if after %}<a rel="next" href="{{ after.slug }}.html"><span>{{ t.next }}</span>{{ after[lang] }}</a>{% endif %}
-</nav>
+{% if before or after %}<nav class="turn" aria-label="{{ t.previous }}, {{ t.next }}">
+{% if before %}<a rel="prev" href="{{ '/' | relative_url }}{{ lang }}/{{ before.slug }}.html"><span>{{ t.previous }}</span>{{ before[lang] }}</a>{% endif %}
+{% if after %}<a rel="next" href="{{ '/' | relative_url }}{{ lang }}/{{ after.slug }}.html"><span>{{ t.next }}</span>{{ after[lang] }}</a>{% endif %}
+</nav>{% endif %}
 <p class="edit"><a href="https://github.com/Yagiz243/p-rust-docs/edit/main/{{ page.path }}">{{ t.edit }}</a></p>
 </main>
 </div>

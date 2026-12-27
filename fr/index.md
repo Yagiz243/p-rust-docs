@@ -37,7 +37,7 @@ cd mon-app
 p-rust run web
 ```
 
-Construis ensuite quelque chose de vrai : le [tutoriel de la liste de tâches](todo.html) part d'un fichier vide et finit sur ton téléphone.
+Construis ensuite quelque chose de vrai : une [liste de tâches](todo.html) pour commencer, puis une [boutique en ligne](shop.html) complète. Pour trouver une pièce précise, ouvre les [composants](components.html).
 
 ## Une application, six plateformes
 

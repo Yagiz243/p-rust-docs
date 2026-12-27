@@ -7,7 +7,7 @@ Learn [P-Rust](https://github.com/Yagiz243/p-rust), a framework to write one app
 
 Want to see finished apps first? Open [p-rust-examples](https://github.com/Yagiz243/p-rust-examples).
 
-Start with the [to-do list tutorial](https://yagiz243.github.io/p-rust-docs/en/todo.html). A tutorial for a full online shop is being written.
+Start with the [to-do list tutorial](https://yagiz243.github.io/p-rust-docs/en/todo.html), then build an [online shop](https://yagiz243.github.io/p-rust-docs/en/shop.html).
 
 ## In this repository
 

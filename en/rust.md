@@ -5,7 +5,7 @@ slug: rust
 
 A P-Rust app is written in Rust, and there is no way around it yet. But you need little of it to start.
 
-**1. Start from a template.** Create an app with `--modele boutique`, then change the texts, prices and colours in
+**1. Start from a template.** Create an app with `--template shop`, then change the texts, prices and colours in
 `src/lib.rs`. Run `p-rust run web` again after each change.
 
 **2. Get help from an AI.** Every new project contains `AGENTS.md`, a summary of P-Rust made for assistants. Give it this

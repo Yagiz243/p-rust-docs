@@ -35,7 +35,7 @@ p-rust build mac    # build the .app and a .zip to share, in target/p-rust/
 ```
 
 - The same app runs on Apple silicon (M1 and later) and Intel Macs, from macOS 11.
-- It has its icon and a menu: copy, paste, full screen, quit. The menu is in French for now.
+- It has its icon and a menu: copy, paste, full screen, quit.
 - Data stays in `~/Library/Application Support`, in a folder named after the `id`.
 - Location and notifications are not available on Mac yet.
 - Without a paid Apple account, macOS blocks the first launch of a downloaded app. The user goes to

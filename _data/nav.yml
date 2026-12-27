@@ -3,10 +3,12 @@
   pages:
     - { slug: start, en: Install and first app, fr: Installer et première application }
     - { slug: todo, en: "Tutorial: a to-do list", fr: "Tutoriel : une liste de tâches" }
+    - { slug: shop, en: "Tutorial: an online shop", fr: "Tutoriel : une boutique" }
     - { slug: rust, en: New to Rust?, fr: Tu ne connais pas Rust ? }
 - en: Build screens
   fr: Construire les écrans
   pages:
+    - { slug: components, en: Components, fr: Composants }
     - { slug: look, en: Colours and tabs, fr: Couleurs et onglets }
     - { slug: social, en: A social feed, fr: Un réseau social }
 - en: Go further

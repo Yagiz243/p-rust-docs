@@ -10,7 +10,7 @@ only has to receive and return JSON.
 Start the server in one terminal:
 
 ```
-cargo run -p carnet-serveur
+cargo run -p notes-server
 ```
 
 and the app in another:
@@ -20,16 +20,15 @@ cd notes/app
 p-rust run web
 ```
 
-This is what the server can do. The same contract can be written in any language. Its paths and fields are in French:
-`nom` is the name, `mot_de_passe` the password, `jeton` the token, `texte` the text.
+This is what the server can do. The same contract can be written in any language.
 
 | Request | Sends | Receives |
 |---|---|---|
-| `POST /inscription` (sign up) | `{"nom", "mot_de_passe"}` | `{"nom", "jeton"}` |
-| `POST /connexion` (sign in) | `{"nom", "mot_de_passe"}` | `{"nom", "jeton"}` |
-| `POST /deconnexion` (sign out) | the token | nothing |
-| `GET /notes` | the token | `[{"id", "texte"}]` |
-| `POST /notes` | the token, `{"texte"}` | `{"id", "texte"}` |
+| `POST /sign-up` | `{"name", "password"}` | `{"name", "token"}` |
+| `POST /sign-in` | `{"name", "password"}` | `{"name", "token"}` |
+| `POST /sign-out` | the token | nothing |
+| `GET /notes` | the token | `[{"id", "text"}]` |
+| `POST /notes` | the token, `{"text"}` | `{"id", "text"}` |
 | `DELETE /notes/{id}` | the token | nothing |
 
 With Rust on both sides, the app and the server share their types (`notes/types`): change a field, and the compiler
