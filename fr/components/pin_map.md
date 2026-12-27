@@ -14,7 +14,7 @@ pin_map([
 .height(300),
 ```
 
-<figure class="demo flat" data-app="components" data-page="pin_map"><img src="../../img/components/pin_map.webp" alt="Une carte avec des points" width="390" height="328"><figcaption>Le code ci-dessus, en marche.</figcaption></figure>
+<figure class="demo flat" data-app="components" data-page="pin_map"><img src="../../img/components/pin_map.webp" alt="Une carte avec des points" width="390" height="336"><figcaption>Une carte de l'exemple <code>showcase</code>, sur iPhone.</figcaption></figure>
 
 | Option | Ce que ça fait |
 |---|---|
