@@ -1,6 +1,7 @@
 ---
 title: "Components"
 slug: components
+description: "Every P-Rust component for Rust mobile, web and desktop apps, with its picture and its code."
 ---
 
 Every component, with its picture and its code. Tap one to see it working.

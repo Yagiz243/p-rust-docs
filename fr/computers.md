@@ -1,6 +1,7 @@
 ---
 title: "Windows, Mac et Linux"
 slug: computers
+description: "Fabrique une application de bureau en Rust pour Windows, Mac et Linux avec P-Rust."
 ---
 
 ## Faire la version Windows

@@ -1,6 +1,7 @@
 ---
 title: "Colours and tabs"
 slug: look
+description: "Change the colours, shapes and tabs of a Rust app built with P-Rust."
 ---
 
 ## Choose the look

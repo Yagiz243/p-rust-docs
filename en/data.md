@@ -1,6 +1,7 @@
 ---
 title: "Keep data"
 slug: data
+description: "Save and restore the data of a Rust app with P-Rust."
 ---
 
 Add two functions to `impl App`. P-Rust stores this text on the device and gives it back at startup:

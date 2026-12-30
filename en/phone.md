@@ -1,6 +1,7 @@
 ---
 title: "Use the phone"
 slug: phone
+description: "Use the features of the phone from a Rust app with P-Rust."
 ---
 
 In `update`, `ctx` gives access to the phone:

@@ -1,6 +1,7 @@
 ---
 title: "Write the backend"
 slug: backend
+description: "Build the backend of your P-Rust app: a separate program that receives and returns JSON."
 ---
 
 The backend is a separate program that runs on a server. It can be written in Rust, Node.js, PHP or anything else: it

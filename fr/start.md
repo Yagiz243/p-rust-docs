@@ -1,6 +1,7 @@
 ---
 title: "Installer et première application"
 slug: start
+description: "Installe P-Rust et lance ta première application en Rust sur Android, iPhone, le web ou un ordinateur."
 ---
 
 ## Installer

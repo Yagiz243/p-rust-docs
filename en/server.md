@@ -1,6 +1,7 @@
 ---
 title: "Talk to a server"
 slug: server
+description: "Send HTTP requests from a Rust app with P-Rust and handle the answers and errors."
 ---
 
 ```rust

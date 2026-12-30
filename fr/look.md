@@ -1,6 +1,7 @@
 ---
 title: "Couleurs et onglets"
 slug: look
+description: "Change les couleurs, les formes et les onglets d'une application en Rust faite avec P-Rust."
 ---
 
 ## Choisir l'allure

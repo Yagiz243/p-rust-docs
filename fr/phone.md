@@ -1,6 +1,7 @@
 ---
 title: "Utiliser le téléphone"
 slug: phone
+description: "Utilise les fonctions du téléphone depuis une application en Rust avec P-Rust."
 ---
 
 Dans `update`, `ctx` donne accès au téléphone :

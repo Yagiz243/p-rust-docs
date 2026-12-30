@@ -1,6 +1,7 @@
 ---
 title: "Android and Google Play"
 slug: android
+description: "Build the APK of a Rust app with P-Rust and prepare it for the Play Store."
 ---
 
 ## Build the APK

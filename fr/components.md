@@ -1,6 +1,7 @@
 ---
 title: "Composants"
 slug: components
+description: "Tous les composants P-Rust pour tes applications en Rust, avec leur image et leur code."
 ---
 
 Chaque composant, avec son image et son code. Touche-en un pour le voir marcher.

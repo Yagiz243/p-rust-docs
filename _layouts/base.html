@@ -5,13 +5,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.home %}{{ t.home }}{% else %}{{ page.title }} | P-Rust{% endif %}</title>
-<meta name="description" content="{{ page.description | default: t.description }}">
-<meta property="og:title" content="{{ page.title | default: t.home }}">
+<meta name="description" content="{{ page.description | default: t.description | escape }}">
+<link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="P-Rust">
+<meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+<meta property="og:title" content="{% if page.home %}{{ t.home }}{% else %}{{ page.title }} | P-Rust{% endif %}">
+<meta property="og:description" content="{{ page.description | default: t.description | escape }}">
 <meta property="og:image" content="{{ '/assets/icon.png' | absolute_url }}">
 <link rel="icon" href="{{ '/assets/logo.svg' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/assets/icon.png' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 {% if page.home %}<link rel="alternate" hreflang="{{ t.otherlang }}" href="{% if lang == 'fr' %}{{ '/' | absolute_url }}{% else %}{{ '/fr/' | absolute_url }}{% endif %}">{% else %}<link rel="alternate" hreflang="{{ t.otherlang }}" href="{{ '/' | absolute_url }}{{ t.otherlang }}/{{ page.slug }}.html">{% endif %}
+<link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+{% if page.home %}<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"P-Rust","url":{{ '/' | absolute_url | jsonify }}},
+{"@type":"SoftwareSourceCode","name":"P-Rust","description":{{ t.description | jsonify }},"url":{{ '/' | absolute_url | jsonify }},"codeRepository":"https://github.com/Yagiz243/p-rust","programmingLanguage":"Rust","license":"https://opensource.org/license/mit"}
+]}
+</script>{% endif %}
 </head>
 <body data-demo="{{ '/demo/' | relative_url }}" data-copy="{{ t.copy }}" data-copied="{{ t.copied }}" data-try="{{ t.try }}">
 <a class="skip" href="#content">{{ t.skip }}</a>

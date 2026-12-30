@@ -1,6 +1,7 @@
 ---
 title: "Un réseau social"
 slug: social
+description: "Construis un fil d'actualité en Rust avec P-Rust, avec le code de chaque partie."
 ---
 
 | Besoin | Code |

@@ -1,6 +1,7 @@
 ---
 title: "Windows, Mac and Linux"
 slug: computers
+description: "Build a desktop app in Rust for Windows, Mac and Linux with P-Rust."
 ---
 
 ## Build for Windows

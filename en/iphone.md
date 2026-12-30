@@ -1,6 +1,7 @@
 ---
 title: "iPhone"
 slug: iphone
+description: "Build and run a Rust app on iPhone with P-Rust."
 ---
 
 The same Rust code runs on iPhone, from iOS 17. Apple requires a Mac with Xcode to compile it.

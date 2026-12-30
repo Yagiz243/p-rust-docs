@@ -1,6 +1,7 @@
 ---
 title: "New to Rust?"
 slug: rust
+description: "New to Rust? The little you need to know to start building an app with P-Rust."
 ---
 
 A P-Rust app is written in Rust, and there is no way around it yet. But you need little of it to start.

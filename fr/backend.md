@@ -1,6 +1,7 @@
 ---
 title: "Faire le backend"
 slug: backend
+description: "Fais le backend de ton application P-Rust : un programme à part qui reçoit et rend du JSON."
 ---
 
 Le backend est un programme à part, sur un serveur. Il peut être écrit en Rust, en Node.js, en PHP ou autre : il doit

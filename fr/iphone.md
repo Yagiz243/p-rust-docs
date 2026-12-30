@@ -1,6 +1,7 @@
 ---
 title: "iPhone"
 slug: iphone
+description: "Fabrique et lance une application en Rust sur iPhone avec P-Rust."
 ---
 
 Le même code Rust fonctionne sur iPhone, à partir d'iOS 17. Apple demande un Mac avec Xcode pour le compiler.

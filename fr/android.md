@@ -1,6 +1,7 @@
 ---
 title: "Android et Play Store"
 slug: android
+description: "Fabrique l'APK d'une application en Rust avec P-Rust et prépare-la pour le Play Store."
 ---
 
 ## Fabriquer l'APK

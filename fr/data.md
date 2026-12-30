@@ -1,6 +1,7 @@
 ---
 title: "Garder des données"
 slug: data
+description: "Garde les données d'une application en Rust avec P-Rust et retrouve-les au démarrage."
 ---
 
 Ajoute deux fonctions à `impl App`. P-Rust enregistre ce texte sur le téléphone et le rend au démarrage :

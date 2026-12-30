@@ -1,6 +1,7 @@
 ---
 title: "Tu ne connais pas Rust ?"
 slug: rust
+description: "Tu débutes en Rust ? Le peu qu'il faut savoir pour commencer une application avec P-Rust."
 ---
 
 Une application P-Rust s'écrit en Rust : il n'y a pas encore de façon de s'en passer. Mais il en faut peu pour commencer.

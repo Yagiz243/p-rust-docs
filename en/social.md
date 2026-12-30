@@ -1,6 +1,7 @@
 ---
 title: "A social feed"
 slug: social
+description: "Build a social feed in Rust with P-Rust, with the code for each part."
 ---
 
 | You want | Code |
