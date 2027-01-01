@@ -1,6 +1,6 @@
 title: P-Rust
-url: https://yagiz243.github.io
-baseurl: /p-rust-docs
+url: https://p-rust.cloud
+baseurl: ""
 markdown: kramdown
 kramdown:
   input: GFM
